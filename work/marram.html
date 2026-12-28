@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Marram House, a five-room guest house on the North Cornwall coast</title>
+<meta name="description" content="Five rooms behind the dunes on the North Cornwall coast. Breakfast included, dogs welcome in two rooms.">
+<script>(function(c){c.add('js');if(!matchMedia('(prefers-reduced-motion: reduce)').matches)c.add('mo')})(document.documentElement.classList)</script>
+<link rel="preload" href="f/bodoni-moda-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Bodoni;src:url(f/bodoni-moda-latin-opsz-normal.woff2) format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:Bodoni;src:url(f/bodoni-moda-latin-opsz-italic.woff2) format("woff2");font-weight:400 900;font-style:italic;font-display:swap}
+@font-face{font-family:Figtree;src:url(f/figtree-latin-wght-normal.woff2) format("woff2");font-weight:300 900;font-display:swap}
+:root{
+  --olive:#191b14;--olive2:#25281e;--ink:#1d1e1a;
+  --mist:#d7dee0;--pale:#e3e2e7;--sand:#c8c2bd;--slate:#474752;--light:#f1f0f4;--gold:#ecc27c;
+  --pad:clamp(20px,4.2vw,84px);
+  --disp:Bodoni,"Bodoni 72",Didot,"Times New Roman",serif;
+}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{font:400 1.125rem/1.6 Figtree,system-ui,sans-serif;color:var(--ink);background:var(--mist);-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;max-width:none}
+a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}
+h2,h3,.d,.names label,.say,.tot output,.know dt,.top .n,.mob b{font-optical-sizing:none;font-variation-settings:'opsz' 24}
+.say,.know dt,.top .n,.mob b{font-variation-settings:'opsz' 13}
+h2,h3,.d{font-family:var(--disp);font-weight:430;letter-spacing:-.022em;line-height:.98;text-wrap:balance}
+p{text-wrap:pretty}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;left:12px;top:-80px;z-index:50;background:var(--olive);color:var(--light);padding:12px 18px}
+.skip:focus{top:12px}
+
+/* First screen. Everything is placed in photo pixels (--s) from the horizon (--hz). */
+.hero{position:relative;background:var(--olive);--p:0;
+  --vh:max(100svh,600px);--hz:calc(var(--vh)*.63);
+  --w:max(100vw,calc(var(--vh)*.92));--s:calc(var(--w)/1170);--x:0px}
+.mo .hero{height:calc(var(--vh) + 465svh)}
+/* back through the bedroom window: one film, moved by scrolling */
+.room,.morn,.lamp{display:none}.mo .room{display:block;position:absolute;z-index:2;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;visibility:hidden;will-change:opacity,transform;transform-origin:50% 69%}.mo .house{margin-top:-30svh;z-index:2}.mo .morn{display:block;position:absolute;z-index:6;inset:0;background:var(--mist);opacity:0;visibility:hidden;will-change:opacity}
+.mo .lamp{display:block;position:absolute;z-index:3;left:var(--pad);bottom:clamp(30px,6svh,64px);color:var(--light);font-size:clamp(2.4rem,5vw,6rem);max-width:9.5em;opacity:0;visibility:hidden;will-change:opacity,transform}.mo .stage::after{content:"";position:absolute;z-index:2;inset:auto 0 0;height:42%;background:linear-gradient(transparent,rgba(12,11,10,.62));opacity:var(--q,0)}
+.stage{position:relative;height:var(--vh);overflow:hidden;background:#7d7f8e;contain:paint}
+.mo .stage{position:sticky;top:0}
+.stage img{position:absolute}
+.sky{left:var(--x);width:var(--w);height:auto;top:calc(var(--hz) - 832*var(--s))}
+.ground{left:var(--x);width:var(--w);height:auto;top:calc(var(--hz) - 52*var(--s))}
+.dusk,.dim{position:absolute;inset:0;opacity:0}
+.dusk{background:linear-gradient(#17171f 0,#23222e 52%,#4b4048 86%,#a37b52 100%);bottom:auto;height:calc(var(--hz) + 4*var(--s))}
+.dim{top:var(--hz);background:#14151a}
+.word{position:absolute;left:50%;width:95.5vw;transform:translateX(-50%);bottom:calc(var(--vh) - var(--hz) - 9*var(--s));height:min(27.5vw,calc(var(--hz) - 190px))}
+.word svg{position:absolute;left:0;width:100%;height:100%;overflow:visible;fill:#f2f1f5}
+.word .au{fill:#f0b765;opacity:0}
+.wd{position:absolute;inset:0}
+.two{display:none}
+.dune{left:-4.5vw;width:90vw;height:auto;top:calc(var(--hz) - 11.4vw)}
+.shade{position:absolute;left:0;right:0;bottom:0;height:34%;background:linear-gradient(transparent,rgba(18,19,15,.55) 80%)}
+.dim2{position:absolute;left:0;right:0;bottom:0;top:calc(var(--hz) - 7vw);opacity:0;background:linear-gradient(transparent,#12130f 26%)}
+.top{position:absolute;inset:0 0 auto;z-index:5;display:flex;align-items:center;justify-content:space-between;padding:22px var(--pad);color:var(--light)}
+.top .n{font:500 1.5rem/1 var(--disp);letter-spacing:-.01em;text-decoration:none;padding:12px 0}
+.top nav{display:flex;align-items:center;gap:clamp(18px,2.6vw,42px);font-weight:500}
+.top nav a{text-decoration:none;padding:10px 0;min-height:44px;display:flex;align-items:center}
+.top nav a:hover{text-decoration:underline}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border:0;border-radius:2px;background:var(--gold);color:#1a160d;font:600 1.0625rem/1 Figtree,system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:transform .2s}
+.btn:active{transform:translateY(1px)}
+.top nav .btn{min-height:46px;padding:0 22px}
+.top nav .btn:hover,.btn:hover{text-decoration:none;background:#f5d299}
+.intro{position:absolute;z-index:4;left:50vw;bottom:clamp(20px,3.6vh,44px);width:min(36rem,44vw);color:#fff;font-size:1.25rem;line-height:1.42;font-weight:500}
+.after{display:none;color:var(--light);font-size:clamp(2.5rem,6.6vw,8rem)}
+.mo .after{display:block;position:absolute;z-index:3;left:0;top:calc(var(--hz)*.23);padding:0 var(--pad);max-width:none;opacity:clamp(0,(var(--p) - .56)*5.5,1);transform:translateY(calc((1 - clamp(0,(var(--p) - .54)*3.6,1))*46px))}
+.after span{display:block}
+.mo .wd{transform:translateY(calc(clamp(0,var(--p)*1.45,1)*112%));will-change:transform}
+.mo .wd.lag{transform:translateY(calc(clamp(0,(var(--p) - .1)*1.35,1)*225%))}
+.mo .word .au{opacity:clamp(0,(var(--p) - .06)*2.1,1)}
+.mo .dusk{opacity:clamp(0,(var(--p) - .12)*1.35,.94)}
+.mo .dim{opacity:clamp(0,(var(--p) - .12)*.8,.52)}
+.mo .dim2{opacity:clamp(0,(var(--p) - .12)*.4,.26)}
+.mo .dune{transform:translateY(calc(var(--p)*-7svh))}
+.mo .intro{opacity:clamp(0,1.15 - var(--p)*3,1)}
+.mo .stage .riser{position:absolute;inset:0;animation:rise 1.5s cubic-bezier(.16,.75,.2,1) both}
+@keyframes rise{from{transform:translateY(62%)}}
+.word{overflow:visible}
+
+/* The house: type stands in the sky of the photo */
+.house{position:relative;background:var(--mist);overflow:hidden}
+.house .txt{position:relative;z-index:2;display:grid;grid-template-columns:repeat(12,1fr);column-gap:24px;padding:clamp(88px,11vw,190px) var(--pad) 0}
+.house h2{grid-column:1/-1;font-size:clamp(3rem,8.6vw,10.5rem);letter-spacing:-.035em;line-height:.9}
+.house h2 i{display:block;padding-left:1.35em}
+.house .c1{grid-column:6/span 3;margin-top:clamp(36px,5vw,84px)}
+.house .c2{grid-column:9/span 4;margin-top:clamp(36px,5vw,84px)}
+.house p+p{margin-top:1em}
+.house .pic{position:relative;margin-top:-15.5vw;height:58vw;-webkit-mask:linear-gradient(transparent 2%,#000 34%);mask:linear-gradient(transparent 2%,#000 34%)}
+.house .pic img{width:100%;height:100%;object-fit:cover;object-position:50% 0}
+
+/* Rooms */
+.rooms{background:var(--pale);padding:clamp(80px,9vw,150px) var(--pad) clamp(64px,7vw,120px)}
+.rooms .hd{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:clamp(28px,3.4vw,56px)}
+.rooms h2{font-size:clamp(2.1rem,3.3vw,3.8rem)}
+.rooms .hd p{max-width:29rem}
+.pick{display:grid;grid-template-columns:minmax(0,1.32fr) minmax(0,1fr);grid-template-areas:'n s' 'y d';gap:clamp(24px,2.6vw,48px) clamp(32px,5.5vw,110px);align-items:stretch}
+.names{grid-area:n}.pn{grid-area:s}.say{grid-area:y}.pick dl{grid-area:d}
+fieldset{border:0;padding:0;min-width:0}
+.names{display:flex;flex-direction:column;justify-content:space-between}
+.names label{position:relative;display:flex;align-items:baseline;justify-content:space-between;gap:20px;cursor:pointer;padding:.05em 0 .09em;font-family:var(--disp);font-size:clamp(2.9rem,7.1vw,9rem);line-height:.98;letter-spacing:-.035em}
+.names input{position:absolute;opacity:0;width:100%;height:100%;left:0;top:0;margin:0;cursor:pointer}
+.names .nm{position:relative;display:inline-block;transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.names .nm b,.names .nm i{font-weight:430}
+.names .nm i{position:absolute;left:0;top:0;opacity:0}
+.names .nm::before{content:"";position:absolute;left:-.58em;top:.3em;width:.34em;height:.46em;border:max(2px,.022em) solid var(--ink);background:linear-gradient(var(--ink),var(--ink)) 50% 50%/max(2px,.02em) 100% no-repeat,linear-gradient(var(--ink),var(--ink)) 50% 50%/100% max(2px,.02em) no-repeat,var(--gold);transform:scale(0);transform-origin:50% 100%;transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.names .pr{font:500 1.125rem/1 Figtree,system-ui,sans-serif;letter-spacing:0;white-space:nowrap}
+.names input:checked~.nm{transform:translateX(.62em)}
+.names input:checked~.nm b{opacity:0}
+.names input:checked~.nm i{opacity:1}
+.names input:checked~.nm::before{transform:none}
+.names label:has(:focus-visible){outline:3px solid var(--slate);outline-offset:2px}
+@media(hover:hover){.names label:hover .nm{transform:translateX(.12em)}.names label:hover input:checked~.nm{transform:translateX(.62em)}}
+.sash{position:relative;aspect-ratio:1/1;background:var(--olive);overflow:hidden}
+.sash img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.sash .new{animation:sash .75s cubic-bezier(.3,.7,.15,1) both}
+@keyframes sash{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0)}}
+.sash::before,.sash::after{content:"";position:absolute;z-index:3;background:var(--pale)}
+.sash::before{left:0;right:0;top:calc(50% - 5px);height:10px}
+.sash::after{top:0;bottom:0;left:calc(50% - 2px);width:4px}
+.cap{margin-top:12px;font-size:1rem}
+.say{font-family:var(--disp);font-size:clamp(1.5rem,2vw,2.3rem);line-height:1.2;letter-spacing:-.012em;max-width:22em;padding-right:1em}
+.pick dl{display:grid;grid-template-columns:auto 1fr;gap:5px 26px;align-content:start}
+.pick dt{font-weight:650}
+.pick dd{margin:0}
+
+/* Booking */
+.book{background:var(--olive);color:var(--light);padding:clamp(72px,8vw,136px) var(--pad)}
+.book form{display:grid;grid-template-columns:repeat(12,1fr);gap:36px 24px;align-items:end}
+.book h2{grid-column:1/span 8;font-size:clamp(2.7rem,6vw,7rem)}
+.book h2 i{white-space:nowrap}
+.book .tot{grid-column:9/-1;text-align:right}
+.book .tot output{display:block;font-family:var(--disp);font-size:clamp(4rem,8.4vw,10rem);line-height:.8;letter-spacing:-.04em;font-variant-numeric:lining-nums;color:var(--gold)}
+.f{grid-column:span 3;min-width:0}
+.f>label,.f>.lb{display:block;font-weight:600;margin-bottom:8px}
+.f input,.f select{width:100%;height:58px;border:0;border-bottom:2px solid #a7a79d;border-radius:0;background:var(--olive2);color:var(--light);font:500 1.1875rem/1 Figtree,system-ui,sans-serif;padding:0 16px;color-scheme:dark;-webkit-appearance:none;appearance:none}
+.f select{background-image:linear-gradient(45deg,transparent 50%,#f1f0f4 50%),linear-gradient(-45deg,transparent 50%,#f1f0f4 50%);background-size:7px 7px;background-position:calc(100% - 23px) 26px,calc(100% - 16px) 26px;background-repeat:no-repeat}
+.f input:focus-visible,.f select:focus-visible{outline-offset:0}
+.step{display:flex;background:var(--olive2);border-bottom:2px solid #a7a79d;height:58px;align-items:center}
+.step button{width:58px;height:56px;border:0;background:none;color:inherit;font:400 1.75rem/1 Figtree,sans-serif;cursor:pointer}
+.step button:disabled{color:#85867c;cursor:default}
+.step output{flex:1;text-align:center;font-weight:500;font-size:1.1875rem}
+.go .btn{width:100%;height:58px;padding:0 12px}
+.sum{grid-column:1/-1;border-top:1px solid #55574b;padding-top:22px;display:flex;flex-wrap:wrap;gap:6px 40px}
+.sum p{max-width:44rem}
+.msg{grid-column:1/-1;font-size:1.25rem;font-weight:500;color:var(--gold)}
+.msg:empty{display:none}
+
+/* The year */
+.year{background:var(--slate);color:var(--light);padding:clamp(80px,9.5vw,170px) 0 clamp(72px,8vw,140px)}
+.year .hd{padding:0 var(--pad);display:grid;grid-template-columns:repeat(12,1fr);gap:24px;margin-bottom:clamp(40px,5vw,84px)}
+.year h2{grid-column:1/span 7;font-size:clamp(2.7rem,6.2vw,7.4rem)}
+.year .hd p{grid-column:9/-1;align-self:end}
+.sn{padding:0 var(--pad);margin-top:clamp(40px,4.4vw,72px)}
+.sn .hh{display:flex;justify-content:space-between;align-items:baseline;gap:24px;margin-bottom:.95rem}
+.sn h3{font-size:clamp(2.6rem,5vw,6rem);line-height:1;letter-spacing:-.035em}
+.sn .hh p{font-weight:600}
+.bar{position:relative;height:clamp(64px,6.4vw,112px);background:#262530;overflow:hidden}
+.lit{position:absolute;top:0;bottom:0;left:var(--a);width:var(--b);background:linear-gradient(90deg,#ecc27c,rgba(236,194,124,.55) 9%,rgba(236,194,124,0) 30%,rgba(236,194,124,0) 70%,rgba(236,194,124,.55) 91%,#ecc27c),#d9c9ab url(marram-light.webp) 50% 100%/cover}
+.tm{position:absolute;bottom:8px;left:var(--a);width:var(--b);padding:0 12px;display:flex;justify-content:space-between;color:#17171c;font-weight:650;line-height:1.2;font-variant-numeric:tabular-nums}
+.sn .tx{padding-top:14px;max-width:46rem}
+.mo .js-in .lit{clip-path:inset(0 50%)}.mo .js-in .tm{opacity:0}
+.mo .lit{transition:clip-path 1.2s cubic-bezier(.2,.75,.15,1)}.mo .tm{transition:opacity .5s .5s}
+.mo .sn.on .lit{clip-path:inset(0)}.mo .sn.on .tm{opacity:1}
+
+/* Before you come */
+.know{background:var(--sand);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+.know .ph{position:relative;min-height:100%}
+.know .ph img{position:sticky;top:0;width:100%;height:100vh;max-height:1100px;object-fit:cover;object-position:46% 60%}
+.know .in{padding:clamp(72px,8vw,140px) var(--pad) clamp(72px,8vw,140px) clamp(28px,5.4vw,110px)}
+.know h2{font-size:clamp(2.7rem,5.6vw,6.8rem);margin-bottom:clamp(32px,4vw,68px)}
+.know dl{display:grid;grid-template-columns:minmax(0,11rem) minmax(0,1fr);gap:0 28px;max-width:52rem}
+.know dt,.know dd{margin:0;padding:20px 0 22px;border-top:1px solid #8f8882}
+.know dt{font:500 1.6rem/1.15 var(--disp);letter-spacing:-.01em}
+
+.ft{background:var(--olive);color:var(--light);padding:clamp(56px,6vw,100px) var(--pad) 0;overflow:hidden}
+.ft .rw{display:flex;justify-content:space-between;align-items:end;gap:32px 60px;flex-wrap:wrap}
+.ft small{font-size:1rem;line-height:1.6;display:block}
+.ft svg{display:block;width:100%;height:auto;margin-top:clamp(48px,6vw,96px);margin-bottom:-6.4%;fill:var(--gold)}
+.mob{display:none}
+
+@media(max-width:1100px){
+  .house .c1{grid-column:1/span 6}.house .c2{grid-column:7/-1}
+  .f{grid-column:span 6}.go{grid-column:1/-1}
+}
+@media(max-width:820px),(max-aspect-ratio:1/1){
+  .hero{--hz:calc(var(--vh)*.655);--x:-24vw}
+  .word{height:calc(var(--hz)*.66);width:91vw}
+  .one{display:none}.two{display:block}
+  .word .two.wd{height:47.5%}
+  .word .two.wd.a{top:0}.word .two.wd.lag{top:52.5%}
+  .shade{height:27%;background:linear-gradient(transparent,rgba(16,17,13,.8) 62%)}
+  .mo .word .two.wd.a{transform:translateY(calc(clamp(0,(var(--p) - .12)*1.4,1)*235%))}
+  .mo .word .two.wd.lag{transform:translateY(calc(clamp(0,var(--p)*1.7,1)*125%))}
+  .dune{width:158vw;left:-12vw;top:calc(var(--hz) - 17vw)}
+  .intro{left:var(--pad);right:var(--pad);width:auto;max-width:21em;bottom:calc(20px + env(safe-area-inset-bottom));font-size:1.1875rem}
+  .after{font-size:clamp(3rem,13.6vw,7rem)}
+  .top{padding:12px var(--pad)}
+  .top nav a:not(.btn){display:none}
+}
+@media(max-width:820px){
+  body{font-size:1.0625rem;padding-bottom:0}
+  .house .txt{display:block}
+  .house h2 i{padding-left:.6em}
+  .house .c2{margin-top:1em}
+  .house .pic{height:112vw;margin-top:-26vw}
+  .house .pic img{object-position:30% 0}
+  .rooms .hd{display:block}.rooms .hd p{margin-top:14px}
+  .pick{display:block}
+  .names label{font-size:clamp(2.7rem,13vw,5.5rem);line-height:1;min-height:52px}
+  .sash{aspect-ratio:1/.92;margin:22px calc(var(--pad)*-1) 0}
+  .say{margin-top:26px;padding:0}.pick dl{margin-top:20px}
+  .book form{gap:24px 14px}
+  .book h2,.book .tot{grid-column:1/-1;text-align:left}
+  .book .tot{order:8;display:flex;align-items:end;justify-content:space-between;gap:16px;margin-top:8px}
+  .book .tot output{font-size:5.2rem}
+  .sum{order:9}.go{order:10}.msg{order:11}
+  .f.w{grid-column:1/-1}
+  .step button{width:46px}
+  .year .hd{display:block}.year .hd p{margin-top:20px}
+  .sn .hh{display:block}.sn h3{margin-bottom:4px}
+  .tm{padding:0 5px;font-size:.9375rem;letter-spacing:-.01em}
+  .know{display:block}
+  .know .ph img{position:static;height:104vw}
+  .know dl{display:block}
+  .know dt{padding-bottom:0}.know dd{border:0;padding-top:6px}
+  .ft{padding-bottom:0}
+  .mob{display:flex;position:fixed;z-index:20;left:0;right:0;bottom:0;align-items:center;justify-content:space-between;gap:14px;background:var(--olive);color:var(--light);padding:10px 16px calc(10px + env(safe-area-inset-bottom));transform:translateY(110%);visibility:hidden;transition:transform .3s,visibility .3s}
+  .mob.on{transform:none;visibility:visible}
+  .mob b{display:block;font:500 1.3rem/1.15 var(--disp)}
+  .mob span{font-size:1rem;line-height:1.2}
+  html:not(.js) .mob{display:none}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#rooms">Skip to the rooms</a>
+<header class="hero" id="top">
+  <div class="stage">
+    <picture><source media="(max-width:820px)" srcset="marram-sky-1170.webp"><img class="sky" src="marram-sky-2000.webp" width="2000" height="1487" alt=""></picture>
+    <div class="dusk"></div>
+    <h1 class="word"><span class="vh">Marram House</span>
+      <span class="riser" aria-hidden="true">
+        <span class="wd one"><svg viewBox="0 0 8860.6988697052 1500" preserveAspectRatio="none"><path d="M721 1520 165 0H377L828 1218L1255 0H1279L748 1520ZM177 0V1478H328V1500H10V1478H153V22H0V0ZM1622 0V22H1482V1478H1622V1500H1111V1478H1272V0ZM2003 1023V1001H2637V1023ZM2391 -29 2913 1478H3063V1500H2465V1478H2671L2276 256L1850 1478H2076V1500H1636V1478H1824L2352 -29ZM3437 739V725H3735Q3831 725 3898 684Q3965 643 3999 565Q4034 487 4034 376Q4034 266 3999 186Q3965 107 3898 65Q3831 22 3735 22H3077V0H3743Q3897 0 4012 40Q4126 80 4190 163Q4253 246 4253 376Q4253 506 4194 586Q4134 666 4021 702Q3907 739 3743 739ZM3077 1500V1478H3720V1500ZM3293 1488V15H3503V1488ZM4233 1511Q4144 1511 4094 1479Q4043 1447 4021 1392Q3998 1337 3992 1269Q3986 1202 3985 1129Q3984 1057 3977 989Q3970 921 3947 866Q3923 812 3871 779Q3819 747 3727 747H3437V734H3787Q3931 734 4015 775Q4100 815 4143 882Q4185 948 4199 1028Q4213 1108 4214 1187Q4215 1267 4218 1334Q4220 1400 4239 1441Q4258 1481 4310 1481Q4342 1481 4368 1474Q4395 1467 4415 1457L4423 1478Q4399 1491 4350 1501Q4300 1511 4233 1511ZM4797 739V725H5096Q5192 725 5259 684Q5325 643 5360 565Q5395 487 5395 376Q5395 266 5360 186Q5325 107 5258 65Q5192 22 5096 22H4437V0H5104Q5258 0 5372 40Q5487 80 5551 163Q5614 246 5614 376Q5614 506 5555 586Q5495 666 5381 702Q5268 739 5104 739ZM4437 1500V1478H5081V1500ZM4654 1488V15H4864V1488ZM5594 1511Q5505 1511 5454 1479Q5404 1447 5381 1392Q5358 1337 5353 1269Q5347 1202 5346 1129Q5345 1057 5338 989Q5331 921 5308 866Q5284 812 5232 779Q5179 747 5087 747H4797V734H5148Q5292 734 5376 775Q5461 815 5503 882Q5546 948 5560 1028Q5574 1108 5575 1187Q5576 1267 5579 1334Q5581 1400 5600 1441Q5619 1481 5670 1481Q5702 1481 5729 1474Q5755 1467 5776 1457L5784 1478Q5760 1491 5711 1501Q5661 1511 5594 1511ZM6165 1023V1001H6799V1023ZM6553 -29 7075 1478H7225V1500H6627V1478H6833L6438 256L6012 1478H6238V1500H5798V1478H5986L6514 -29ZM7960 1520 7404 0H7615L8067 1218L8493 0H8517L7987 1520ZM7415 0V1478H7567V1500H7248V1478H7392V22H7239V0ZM8861 0V22H8721V1478H8861V1500H8350V1478H8511V0Z"/></svg><svg class="au" viewBox="0 0 8860.6988697052 1500" preserveAspectRatio="none"><path d="M721 1520 165 0H377L828 1218L1255 0H1279L748 1520ZM177 0V1478H328V1500H10V1478H153V22H0V0ZM1622 0V22H1482V1478H1622V1500H1111V1478H1272V0ZM2003 1023V1001H2637V1023ZM2391 -29 2913 1478H3063V1500H2465V1478H2671L2276 256L1850 1478H2076V1500H1636V1478H1824L2352 -29ZM3437 739V725H3735Q3831 725 3898 684Q3965 643 3999 565Q4034 487 4034 376Q4034 266 3999 186Q3965 107 3898 65Q3831 22 3735 22H3077V0H3743Q3897 0 4012 40Q4126 80 4190 163Q4253 246 4253 376Q4253 506 4194 586Q4134 666 4021 702Q3907 739 3743 739ZM3077 1500V1478H3720V1500ZM3293 1488V15H3503V1488ZM4233 1511Q4144 1511 4094 1479Q4043 1447 4021 1392Q3998 1337 3992 1269Q3986 1202 3985 1129Q3984 1057 3977 989Q3970 921 3947 866Q3923 812 3871 779Q3819 747 3727 747H3437V734H3787Q3931 734 4015 775Q4100 815 4143 882Q4185 948 4199 1028Q4213 1108 4214 1187Q4215 1267 4218 1334Q4220 1400 4239 1441Q4258 1481 4310 1481Q4342 1481 4368 1474Q4395 1467 4415 1457L4423 1478Q4399 1491 4350 1501Q4300 1511 4233 1511ZM4797 739V725H5096Q5192 725 5259 684Q5325 643 5360 565Q5395 487 5395 376Q5395 266 5360 186Q5325 107 5258 65Q5192 22 5096 22H4437V0H5104Q5258 0 5372 40Q5487 80 5551 163Q5614 246 5614 376Q5614 506 5555 586Q5495 666 5381 702Q5268 739 5104 739ZM4437 1500V1478H5081V1500ZM4654 1488V15H4864V1488ZM5594 1511Q5505 1511 5454 1479Q5404 1447 5381 1392Q5358 1337 5353 1269Q5347 1202 5346 1129Q5345 1057 5338 989Q5331 921 5308 866Q5284 812 5232 779Q5179 747 5087 747H4797V734H5148Q5292 734 5376 775Q5461 815 5503 882Q5546 948 5560 1028Q5574 1108 5575 1187Q5576 1267 5579 1334Q5581 1400 5600 1441Q5619 1481 5670 1481Q5702 1481 5729 1474Q5755 1467 5776 1457L5784 1478Q5760 1491 5711 1501Q5661 1511 5594 1511ZM6165 1023V1001H6799V1023ZM6553 -29 7075 1478H7225V1500H6627V1478H6833L6438 256L6012 1478H6238V1500H5798V1478H5986L6514 -29ZM7960 1520 7404 0H7615L8067 1218L8493 0H8517L7987 1520ZM7415 0V1478H7567V1500H7248V1478H7392V22H7239V0ZM8861 0V22H8721V1478H8861V1500H8350V1478H8511V0Z"/></svg></span>
+        <span class="wd two a"><svg viewBox="0 0 4423.3494348526 1500" preserveAspectRatio="none"><path d="M721 1520 165 0H377L828 1218L1255 0H1279L748 1520ZM177 0V1478H328V1500H10V1478H153V22H0V0ZM1622 0V22H1482V1478H1622V1500H1111V1478H1272V0ZM2003 1023V1001H2637V1023ZM2391 -29 2913 1478H3063V1500H2465V1478H2671L2276 256L1850 1478H2076V1500H1636V1478H1824L2352 -29ZM3437 739V725H3735Q3831 725 3898 684Q3965 643 3999 565Q4034 487 4034 376Q4034 266 3999 186Q3965 107 3898 65Q3831 22 3735 22H3077V0H3743Q3897 0 4012 40Q4126 80 4190 163Q4253 246 4253 376Q4253 506 4194 586Q4134 666 4021 702Q3907 739 3743 739ZM3077 1500V1478H3720V1500ZM3293 1488V15H3503V1488ZM4233 1511Q4144 1511 4094 1479Q4043 1447 4021 1392Q3998 1337 3992 1269Q3986 1202 3985 1129Q3984 1057 3977 989Q3970 921 3947 866Q3923 812 3871 779Q3819 747 3727 747H3437V734H3787Q3931 734 4015 775Q4100 815 4143 882Q4185 948 4199 1028Q4213 1108 4214 1187Q4215 1267 4218 1334Q4220 1400 4239 1441Q4258 1481 4310 1481Q4342 1481 4368 1474Q4395 1467 4415 1457L4423 1478Q4399 1491 4350 1501Q4300 1511 4233 1511Z"/></svg><svg class="au" viewBox="0 0 4423.3494348526 1500" preserveAspectRatio="none"><path d="M721 1520 165 0H377L828 1218L1255 0H1279L748 1520ZM177 0V1478H328V1500H10V1478H153V22H0V0ZM1622 0V22H1482V1478H1622V1500H1111V1478H1272V0ZM2003 1023V1001H2637V1023ZM2391 -29 2913 1478H3063V1500H2465V1478H2671L2276 256L1850 1478H2076V1500H1636V1478H1824L2352 -29ZM3437 739V725H3735Q3831 725 3898 684Q3965 643 3999 565Q4034 487 4034 376Q4034 266 3999 186Q3965 107 3898 65Q3831 22 3735 22H3077V0H3743Q3897 0 4012 40Q4126 80 4190 163Q4253 246 4253 376Q4253 506 4194 586Q4134 666 4021 702Q3907 739 3743 739ZM3077 1500V1478H3720V1500ZM3293 1488V15H3503V1488ZM4233 1511Q4144 1511 4094 1479Q4043 1447 4021 1392Q3998 1337 3992 1269Q3986 1202 3985 1129Q3984 1057 3977 989Q3970 921 3947 866Q3923 812 3871 779Q3819 747 3727 747H3437V734H3787Q3931 734 4015 775Q4100 815 4143 882Q4185 948 4199 1028Q4213 1108 4214 1187Q4215 1267 4218 1334Q4220 1400 4239 1441Q4258 1481 4310 1481Q4342 1481 4368 1474Q4395 1467 4415 1457L4423 1478Q4399 1491 4350 1501Q4300 1511 4233 1511Z"/></svg></span>
+        <span class="wd two lag"><svg viewBox="0 0 4423.3494348526 1500" preserveAspectRatio="none"><path d="M360 739V725H658Q754 725 821 684Q888 643 923 565Q957 487 957 376Q957 266 923 186Q888 107 821 65Q754 22 658 22H0V0H667Q820 0 935 40Q1050 80 1113 163Q1177 246 1177 376Q1177 506 1117 586Q1058 666 944 702Q830 739 667 739ZM0 1500V1478H644V1500ZM216 1488V15H427V1488ZM1157 1511Q1067 1511 1017 1479Q967 1447 944 1392Q921 1337 915 1269Q909 1202 908 1129Q907 1057 901 989Q894 921 870 866Q847 812 794 779Q742 747 650 747H360V734H710Q854 734 939 775Q1024 815 1066 882Q1108 948 1123 1028Q1137 1108 1138 1187Q1139 1267 1141 1334Q1144 1400 1163 1441Q1182 1481 1233 1481Q1265 1481 1292 1474Q1318 1467 1339 1457L1347 1478Q1323 1491 1273 1501Q1224 1511 1157 1511ZM1727 1023V1001H2362V1023ZM2116 -29 2638 1478H2787V1500H2190V1478H2396L2001 256L1574 1478H1801V1500H1361V1478H1549L2077 -29ZM3522 1520 2966 0H3178L3629 1218L4056 0H4080L3550 1520ZM2978 0V1478H3129V1500H2811V1478H2954V22H2801V0ZM4423 0V22H4283V1478H4423V1500H3912V1478H4073V0Z"/></svg><svg class="au" viewBox="0 0 4423.3494348526 1500" preserveAspectRatio="none"><path d="M360 739V725H658Q754 725 821 684Q888 643 923 565Q957 487 957 376Q957 266 923 186Q888 107 821 65Q754 22 658 22H0V0H667Q820 0 935 40Q1050 80 1113 163Q1177 246 1177 376Q1177 506 1117 586Q1058 666 944 702Q830 739 667 739ZM0 1500V1478H644V1500ZM216 1488V15H427V1488ZM1157 1511Q1067 1511 1017 1479Q967 1447 944 1392Q921 1337 915 1269Q909 1202 908 1129Q907 1057 901 989Q894 921 870 866Q847 812 794 779Q742 747 650 747H360V734H710Q854 734 939 775Q1024 815 1066 882Q1108 948 1123 1028Q1137 1108 1138 1187Q1139 1267 1141 1334Q1144 1400 1163 1441Q1182 1481 1233 1481Q1265 1481 1292 1474Q1318 1467 1339 1457L1347 1478Q1323 1491 1273 1501Q1224 1511 1157 1511ZM1727 1023V1001H2362V1023ZM2116 -29 2638 1478H2787V1500H2190V1478H2396L2001 256L1574 1478H1801V1500H1361V1478H1549L2077 -29ZM3522 1520 2966 0H3178L3629 1218L4056 0H4080L3550 1520ZM2978 0V1478H3129V1500H2811V1478H2954V22H2801V0ZM4423 0V22H4283V1478H4423V1500H3912V1478H4073V0Z"/></svg></span>
+      </span>
+    </h1>
+    <picture><source media="(max-width:820px)" srcset="marram-ground-1170.webp"><img class="ground" src="marram-ground-2000.webp" width="2000" height="1297" alt="A wide sandy bay under grey cloud, with a strip of gold light along the horizon and two people walking by the water"></picture>
+    <div class="dim"></div>
+    <picture><source media="(max-width:820px)" srcset="marram-dune-1000.webp"><img class="dune" src="marram-dune-1700.webp" width="1700" height="1290" alt=""></picture>
+    <div class="shade"></div><div class="dim2"></div>
+    <p class="intro">A guest house with five rooms, behind the dunes on the North Cornwall coast. From £115 a night with breakfast.</p>
+    <canvas class="room" width="1040" height="604" aria-hidden="true"></canvas><p class="lamp d">The lamp's on <i>when you get back.</i></p><div class="morn"></div>
+    <p class="after d"><span>Five rooms behind the dunes.</span><span><i>Four minutes to the sea.</i></span></p>
+    <div class="top"><a class="n" href="#top">Marram House</a><nav aria-label="Main"><a href="#rooms">Rooms</a><a href="#year">Tide and light</a><a href="#know">Before you come</a><a class="btn" href="#book">Book a room</a></nav></div>
+  </div>
+</header>
+
+<main>
+<section class="house" id="house">
+  <div class="txt">
+    <h2>Boots by the door,<i>kettle on.</i></h2>
+    <div class="c1"><p>Marram is the grass that holds the dunes together. It grows right up to our back gate, and the path to the beach goes straight through it. On foot, the sea is four minutes away.</p></div>
+    <div class="c2"><p>The house is small and quiet. Breakfast is cooked to order between 8 and 10: eggs, smoked fish, porridge, good toast. There is a drying room for wet coats, a wood burner in the sitting room and no television in the bedrooms.</p><p>We live next door, so there is always someone to ask about the tide.</p></div>
+  </div>
+  <div class="pic"><img src="cliff.webp" width="1500" height="1125" loading="lazy" alt="Wind-bent grass on the edge of a low cliff, with a long beach and white surf below"></div>
+</section>
+
+<section class="rooms" id="rooms">
+  <div class="hd"><h2>Choose a room by its window</h2><p>Each picture shows the view you wake up to. Prices are per room, per night, with breakfast for two.</p></div>
+  <div class="pick">
+    <fieldset class="names"><legend class="vh">Choose a room</legend><label><input type="radio" name="pick" value="0" checked><span class="nm"><b>Headland</b><i aria-hidden="true">Headland</i></span><span class="pr">£185</span></label><label><input type="radio" name="pick" value="1"><span class="nm"><b>Strandline</b><i aria-hidden="true">Strandline</i></span><span class="pr">£170</span></label><label><input type="radio" name="pick" value="2"><span class="nm"><b>Lee</b><i aria-hidden="true">Lee</i></span><span class="pr">£150</span></label><label><input type="radio" name="pick" value="3"><span class="nm"><b>Footpath</b><i aria-hidden="true">Footpath</i></span><span class="pr">£150</span></label><label><input type="radio" name="pick" value="4"><span class="nm"><b>Skylight</b><i aria-hidden="true">Skylight</i></span><span class="pr">£135</span></label></fieldset>
+    <div class="pn"><div class="sash" id="sash"><img src="marram-view-headland.webp" width="720" height="900" alt="Sea and a low headland under grey cloud, with gold light on the horizon"></div></div>
+    <p class="say" id="say" aria-live="polite">Top floor, facing west. You can see the whole bay from bed, and the last of the light lands on the far wall.</p>
+    <dl><dt>Bed</dt><dd id="bed">Super king, 180cm</dd><dt>Bathroom</dt><dd id="bath">Bath under the window, separate shower</dd><dt>Floor</dt><dd id="floor">Second floor, 31 stairs</dd><dt>Dogs</dt><dd id="dogs">Not in this room</dd></dl>
+  </div>
+</section>
+
+<section class="book" id="book">
+  <form id="form" novalidate>
+    <h2>Stay in <i id="bn">Headland</i></h2>
+    <div class="tot"><output id="total" for="room date dog">£370</output></div>
+    <div class="f w"><label for="room">Room</label><select id="room"><option value="0">Headland, £185</option><option value="1">Strandline, £170</option><option value="2">Lee, £150</option><option value="3">Footpath, £150</option><option value="4">Skylight, £135</option></select></div>
+    <div class="f w"><label for="date">Arriving</label><input type="date" id="date" required></div>
+    <div class="f"><span class="lb" id="nl">Nights</span><div class="step" role="group" aria-labelledby="nl"><button type="button" data-n="-1" aria-label="One night fewer">&minus;</button><output id="nights">2</output><button type="button" data-n="1" aria-label="One night more">+</button></div></div>
+    <div class="f"><span class="lb" id="gl">Guests</span><div class="step" role="group" aria-labelledby="gl"><button type="button" data-g="-1" aria-label="One guest fewer">&minus;</button><output id="guests">2</output><button type="button" data-g="1" aria-label="One guest more">+</button></div></div>
+    <div class="f w"><label for="dog">Bringing a dog?</label><select id="dog"><option value="0">No dog</option><option value="1">One dog, £10 a night</option><option value="2">Two dogs, £20 a night</option></select></div>
+    <div class="f w"><label for="name">Your name</label><input id="name" autocomplete="name" required></div>
+    <div class="f w"><label for="email">Your email</label><input id="email" type="email" autocomplete="email" required></div>
+    <div class="f w go"><button class="btn" type="submit">Ask for these dates</button></div>
+    <div class="sum"><p id="sum"></p><p id="note"></p></div>
+    <p class="msg" id="msg" role="status"></p>
+  </form>
+</section>
+
+<section class="year" id="year">
+  <div class="hd"><h2>How much day you get, and when</h2><p>Each bar is midnight to midnight, and the lit part is daylight in the middle of the season. Low tide comes about 50 minutes later each day. The very lowest ones fall near midday, just after a full or new moon, and that is when the beach is at its widest.</p></div>
+  <article class="sn" style="--a:34.38%;--b:35.21%"><div class="hh"><h3>Winter</h3><p>December to February, sea about 10°C</p></div><div class="bar"><div class="lit"></div><div class="tm"><span><span class="vh">Light from </span>8.15am</span><span><span class="vh">until </span>4.40pm</span></div></div><p class="tx">Big swell and an empty beach. Watch the waves from the dunes and keep well back from the edge. A walk after lunch ends in the dark, so start before two.</p></article>
+  <article class="sn" style="--a:26.94%;--b:57.15%"><div class="hh"><h3>Spring</h3><p>March to May, sea about 10°C</p></div><div class="bar"><div class="lit"></div><div class="tm"><span><span class="vh">Light from </span>6.30am</span><span><span class="vh">until </span>8.10pm</span></div></div><p class="tx">Dry, bright and still cold in the wind. Thrift flowers along the cliffs in May. The water is at its coldest in March, so swimmers want a full wetsuit.</p></article>
+  <article class="sn" style="--a:22.50%;--b:66.81%"><div class="hh"><h3>Summer</h3><p>June to August, sea about 16°C</p></div><div class="bar"><div class="lit"></div><div class="tm"><span><span class="vh">Light from </span>5.25am</span><span><span class="vh">until </span>9.25pm</span></div></div><p class="tx">You can swim after supper and walk home in daylight. Dogs are kept off the main beach from 10am to 6pm in July and August, so take them early.</p></article>
+  <article class="sn" style="--a:32.36%;--b:44.17%"><div class="hh"><h3>Autumn</h3><p>September to November, sea about 15°C</p></div><div class="bar"><div class="lit"></div><div class="tm"><span><span class="vh">Light from </span>7.45am</span><span><span class="vh">until </span>6.20pm</span></div></div><p class="tx">The sea holds its summer warmth into October. Sunset lands around supper time, and the car park up the lane is empty again on weekdays.</p></article>
+
+</section>
+
+<section class="know" id="know">
+  <div class="ph"><img src="dunes.webp" width="1200" height="1200" loading="lazy" alt="Footprints leading through sand dunes in low evening sun"></div>
+  <div class="in">
+    <h2>Before you come</h2>
+    <dl>
+      <dt>Arriving</dt><dd>Rooms are ready from 4pm and we are up until 10pm. Running later? Tell us and we will leave a key in the porch. Check out by 10.30am.</dd>
+      <dt>Parking</dt><dd>One space per room on the gravel behind the house, free. There is a slow charger for electric cars, £8 a night.</dd>
+      <dt>Dogs</dt><dd>Welcome in Lee and Footpath, two at most, £10 a night each. There is an outdoor tap, a pile of old towels and a corner of the breakfast room for them.</dd>
+      <dt>Supper</dt><dd>We make soup and bread if you ask by noon, £12 each. The pub is a 15 minute walk up the lane, so bring a torch from October to March.</dd>
+      <dt>Walking</dt><dd>The coast path passes the end of the garden. North takes you to the headland and back in 50 minutes. South is two hours along the cliffs.</dd>
+      <dt>Bring</dt><dd>A windproof coat in every month, shoes you can empty sand out of, and something to swim in. We have flasks, maps and spare wellies.</dd>
+      <dt>Getting here</dt><dd>The last mile is a single track lane with passing places. By train, the nearest mainline station is about 40 minutes away by taxi, and we can book one for you.</dd>
+      <dt>Stairs</dt><dd>Lee and Footpath are on the ground floor with no steps from the car park. The other three rooms are upstairs and there is no lift.</dd>
+    </dl>
+  </div>
+</section>
+</main>
+
+<footer class="ft">
+  <div class="rw"><small>A concept site by Hygge. This business is made up.<br>Dune photo by Oliver Rowbury. Other photos from Unsplash.</small><a class="btn" href="#book">Book a room</a></div>
+  <svg viewBox="0 0 8860.6988697052 1500" aria-hidden="true"><path d="M721 1520 165 0H377L828 1218L1255 0H1279L748 1520ZM177 0V1478H328V1500H10V1478H153V22H0V0ZM1622 0V22H1482V1478H1622V1500H1111V1478H1272V0ZM2003 1023V1001H2637V1023ZM2391 -29 2913 1478H3063V1500H2465V1478H2671L2276 256L1850 1478H2076V1500H1636V1478H1824L2352 -29ZM3437 739V725H3735Q3831 725 3898 684Q3965 643 3999 565Q4034 487 4034 376Q4034 266 3999 186Q3965 107 3898 65Q3831 22 3735 22H3077V0H3743Q3897 0 4012 40Q4126 80 4190 163Q4253 246 4253 376Q4253 506 4194 586Q4134 666 4021 702Q3907 739 3743 739ZM3077 1500V1478H3720V1500ZM3293 1488V15H3503V1488ZM4233 1511Q4144 1511 4094 1479Q4043 1447 4021 1392Q3998 1337 3992 1269Q3986 1202 3985 1129Q3984 1057 3977 989Q3970 921 3947 866Q3923 812 3871 779Q3819 747 3727 747H3437V734H3787Q3931 734 4015 775Q4100 815 4143 882Q4185 948 4199 1028Q4213 1108 4214 1187Q4215 1267 4218 1334Q4220 1400 4239 1441Q4258 1481 4310 1481Q4342 1481 4368 1474Q4395 1467 4415 1457L4423 1478Q4399 1491 4350 1501Q4300 1511 4233 1511ZM4797 739V725H5096Q5192 725 5259 684Q5325 643 5360 565Q5395 487 5395 376Q5395 266 5360 186Q5325 107 5258 65Q5192 22 5096 22H4437V0H5104Q5258 0 5372 40Q5487 80 5551 163Q5614 246 5614 376Q5614 506 5555 586Q5495 666 5381 702Q5268 739 5104 739ZM4437 1500V1478H5081V1500ZM4654 1488V15H4864V1488ZM5594 1511Q5505 1511 5454 1479Q5404 1447 5381 1392Q5358 1337 5353 1269Q5347 1202 5346 1129Q5345 1057 5338 989Q5331 921 5308 866Q5284 812 5232 779Q5179 747 5087 747H4797V734H5148Q5292 734 5376 775Q5461 815 5503 882Q5546 948 5560 1028Q5574 1108 5575 1187Q5576 1267 5579 1334Q5581 1400 5600 1441Q5619 1481 5670 1481Q5702 1481 5729 1474Q5755 1467 5776 1457L5784 1478Q5760 1491 5711 1501Q5661 1511 5594 1511ZM6165 1023V1001H6799V1023ZM6553 -29 7075 1478H7225V1500H6627V1478H6833L6438 256L6012 1478H6238V1500H5798V1478H5986L6514 -29ZM7960 1520 7404 0H7615L8067 1218L8493 0H8517L7987 1520ZM7415 0V1478H7567V1500H7248V1478H7392V22H7239V0ZM8861 0V22H8721V1478H8861V1500H8350V1478H8511V0Z"/></svg>
+</footer>
+<div class="mob" id="mob"><div><b id="mn">Headland</b><span id="mp">£370 for 2 nights</span></div><a class="btn" href="#book">Book</a></div>
+
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)},root=document.documentElement;
+var R=[{"id": "headland", "name": "Headland", "price": 185, "dog": 0, "bed": "Super king, 180cm", "bath": "Bath under the window, separate shower", "floor": "Second floor, 31 stairs", "say": "Top floor, facing west. You can see the whole bay from bed, and the last of the light lands on the far wall.", "alt": "Sea and a low headland under grey cloud, with gold light on the horizon"}, {"id": "strandline", "name": "Strandline", "price": 170, "dog": 0, "bed": "King, 150cm", "bath": "Walk-in shower", "floor": "First floor, 15 stairs", "say": "First floor, on the corner. The window looks down the beach, and you will hear the surf with it open.", "alt": "White surf running up a long beach, seen from above"}, {"id": "lee", "name": "Lee", "price": 150, "dog": 1, "bed": "King, 150cm", "bath": "Walk-in shower with a seat", "floor": "Ground floor, no steps", "say": "Tucked on the sheltered side, with its own door to the garden. Grass, then sand, then the sea in the gap.", "alt": "Thick marram grass on a dune with the beach behind it"}, {"id": "footpath", "name": "Footpath", "price": 150, "dog": 1, "bed": "Super king, or two singles", "bath": "Bath with a shower over it", "floor": "Ground floor, no steps", "say": "The path to the beach starts under this window. Best in the evening, when the sun gets low between the dunes.", "alt": "Footprints crossing the dunes in low sun"}, {"id": "skylight", "name": "Skylight", "price": 135, "dog": 0, "bed": "Double, 135cm", "bath": "Shower", "floor": "Second floor, 34 stairs", "say": "The small one in the roof. One big window over the bed and nothing in it but weather.", "alt": "Soft grey cloud filling the whole window"}];
+var st={r:0,n:2,g:2,d:0};
+
+/* scroll: one passive listener, one frame, only writes while the first screen is showing */
+var hero=document.querySelector('.hero'),mob=$('mob'),bk=$('book'),ft=document.querySelector('.ft'),tick=false,last=-1;
+function frame(){
+  tick=false;
+  var b=hero.getBoundingClientRect(),run=Math.min(innerHeight*1.05,b.height-hero.firstElementChild.offsetHeight);
+  if(run>0){var p=Math.min(1,Math.max(0,-b.top/run));if(p!==last){last=p;hero.style.setProperty('--p',p.toFixed(4))}}
+  var k=bk.getBoundingClientRect();
+  mob.classList.toggle('on',b.bottom<innerHeight*.5&&!(k.top<innerHeight*.75&&k.bottom>innerHeight*.35)&&ft.getBoundingClientRect().top>innerHeight-40);
+}
+function ask(){if(!tick){tick=true;requestAnimationFrame(frame)}}
+addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask);frame();
+
+/* daylight bars open once */
+var sn=[].slice.call(document.querySelectorAll('.sn'));
+if('IntersectionObserver' in window&&root.classList.contains('mo')){
+  var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target)}})},{rootMargin:'0px 0px -12% 0px'});
+  sn.forEach(function(s){s.classList.add('js-in');io.observe(s)});
+}
+
+/* rooms and booking */
+var sash=$('sash'),radios=[].slice.call(document.querySelectorAll('[name=pick]'));
+function room(i){
+  if(i===st.r)return;
+  st.r=i;var r=R[i],im=new Image();
+  im.width=720;im.height=900;im.alt=r.alt;im.src='marram-view-'+r.id+'.webp';
+  function put(){
+    if(R[st.r]!==r)return;
+    im.className='new';sash.appendChild(im);
+    setTimeout(function(){while(sash.firstElementChild!==im&&sash.contains(im))sash.removeChild(sash.firstElementChild)},800);
+  }
+  if(im.decode)im.decode().then(put,put);else im.onload=put;
+  $('say').textContent=r.say;$('bed').textContent=r.bed;$('bath').textContent=r.bath;$('floor').textContent=r.floor;$('dogs').textContent=r.dog?'Yes, up to two':'Not in this room';
+  radios[i].checked=true;$('room').value=i;calc();
+}
+radios.forEach(function(x,i){x.addEventListener('change',function(){room(i)})});
+$('room').addEventListener('change',function(){room(+this.value)});
+function iso(d){return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)}
+var now=new Date(),t=new Date(now.getFullYear(),now.getMonth(),now.getDate()+14);
+while(t.getDay()!==5)t.setDate(t.getDate()+1);
+$('date').min=iso(now);$('date').value=iso(t);
+function day(d){return d.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'})}
+function calc(){
+  var r=R[st.r],v=$('date').value,d=null,sum=0,wn=0,q;
+  if(v){q=v.split('-');d=new Date(+q[0],q[1]-1,+q[2])}
+  if(!r.dog)st.d=0;
+  var dg=$('dog');dg.disabled=!r.dog;dg.options[0].text=r.dog?'No dog':'Dogs stay in Lee or Footpath';dg.value=st.d;
+  for(var i=0;i<st.n;i++){
+    var m=d?new Date(d.getFullYear(),d.getMonth(),d.getDate()+i).getMonth():5,w=m>9||m<3;
+    if(w)wn++;
+    sum+=r.price-(w?20:0)-(st.g===1?15:0)+st.d*10;
+  }
+  $('total').textContent='£'+sum.toLocaleString('en-GB');
+  $('bn').textContent=r.name;$('nights').textContent=st.n;$('guests').textContent=st.g;
+  $('mn').textContent=r.name;$('mp').textContent='£'+sum.toLocaleString('en-GB')+' for '+st.n+' nights';
+  document.querySelector('[data-n="-1"]').disabled=st.n<=2;document.querySelector('[data-n="1"]').disabled=st.n>=14;
+  document.querySelector('[data-g="-1"]').disabled=st.g<=1;document.querySelector('[data-g="1"]').disabled=st.g>=2;
+  var x='';
+  if(d){var e=new Date(d.getFullYear(),d.getMonth(),d.getDate()+st.n);x=day(d)+' to '+day(e)+'. '}
+  $('sum').textContent=x+st.n+' nights for '+(st.g===1?'one person':'two people')+(st.d?' and '+(st.d===1?'one dog':'two dogs'):'')+', breakfast included.';
+  $('note').textContent=(wn?(wn===st.n?'Winter price: ':wn+' of these at the winter price: ')+'£20 a night less. ':'')+(st.g===1?'£15 a night less for one person. ':'')+'Two nights minimum.';
+}
+document.querySelectorAll('.step button').forEach(function(b){b.addEventListener('click',function(){
+  if(b.dataset.n)st.n=Math.min(14,Math.max(2,st.n+ +b.dataset.n));
+  if(b.dataset.g)st.g=Math.min(2,Math.max(1,st.g+ +b.dataset.g));calc();$('msg').textContent='';
+})});
+$('date').addEventListener('change',calc);
+$('dog').addEventListener('change',function(){st.d=+this.value;calc()});
+$('form').addEventListener('submit',function(e){
+  e.preventDefault();var m=$('msg'),bad=null,say='';
+  ['date','name','email'].forEach(function(i){var f=$(i),ok=f.checkValidity()&&f.value.trim();f.setAttribute('aria-invalid',!ok);if(!ok&&!bad){bad=f;say={date:'Please choose an arrival date from today onwards.',name:'Please add your name.',email:'Please add an email address we could reply to.'}[i]}});
+  if(bad){m.textContent=say;bad.focus();return}
+  m.textContent='This is a demo, so nothing was sent.';
+});
+calc();
+})();
+</script>
+<script>
+(function(){
+if(!document.documentElement.classList.contains('mo')||!window.createImageBitmap)return;
+var h=document.querySelector('.hero'),st=h.firstElementChild,cv=h.querySelector('.room'),c=cv.getContext('2d'),mo=h.querySelector('.morn'),lp=h.querySelector('.lamp'),af=h.querySelector('.after'),tall=innerWidth<=820&&innerHeight>innerWidth,N=tall?24:48,W=tall?470:1040,H=tall?800:604,blob=[],bmp={},busy={},shown='',y=scrollY,q=0,t0=0,cl=function(x){return Math.max(0,Math.min(1,x))},ez=function(a,b,x){x=cl((x-a)/(b-a));return x*x*(3-2*x)};
+cv.width=W;cv.height=H;
+/* fetched coarse to fine, and only the pictures near you are kept decoded */
+function load(){var n=0;function go(){if(n>3)return;fetch('film/'+(tall?'n':'m')+'-'+(n++)+'.json').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){for(var k in d){var s=atob(d[k]),u=new Uint8Array(s.length);for(var j=0;j<s.length;j++)u[j]=s.charCodeAt(j);blob[k]=new Blob([u],{type:'image/webp'})}ask()}).catch(function(){}).then(go)}go()}
+function want(f){for(var d=0;d<10;d++)[f+d,f-d].forEach(function(i){if(i<0||i>=N||!blob[i]||bmp[i]||busy[i])return;busy[i]=1;createImageBitmap(blob[i]).then(function(x){busy[i]=0;bmp[i]=x;ask()},function(){busy[i]=0})});for(var k in bmp)if(Math.abs(k-f)>14){bmp[k].close();delete bmp[k]}}
+function near(f){var b=-1,d=1e9;for(var k in bmp){var e=Math.abs(k-f);if(e<d){d=e;b=+k}}return b}
+function vis(e,o){e.style.opacity=o.toFixed(3);e.style.visibility=o>0?'visible':'hidden'}
+function draw(now){q=0;var dt=Math.min(50,now-t0||16);t0=now;var g=scrollY-y,V=innerHeight;y=Math.abs(g)<.4||Math.abs(g)>V*2?scrollY:y+g*(1-Math.exp(-dt/90));if(y!==scrollY)ask();
+ var v=(y-h.offsetTop)/V;if(v>6)return;var f=cl((v-1.42)/2.5);
+ if(v>.5){var x=(.19+f*.81)*(N-1);want(Math.round(x));var k=near(x);if(k>=0&&k+''!==shown){shown=k+'';c.drawImage(bmp[k],0,0,W,H)}}
+ vis(cv,shown?ez(1.12,1.42,v):0);/* line the two horizons up, then let go */var z=1-ez(1.42,2.3,v),hz=tall?0:1;cv.style.transform=z>0&&hz?'translate3d(0,'+(-z*6).toFixed(2)+'%,0) scale('+(1+z*.2).toFixed(4)+')':'none';var u=ez(1.36,1.72,v);af.style.setProperty('opacity',v>1.3?(1-u).toFixed(3):'');af.style.visibility=u<1?'visible':'hidden';
+ var l=ez(3.1,3.45,v);vis(lp,l);lp.style.transform='translate3d(0,'+((1-l)*36).toFixed(1)+'px,0)';st.style.setProperty('--q',l.toFixed(3));vis(mo,ez(4.06,4.36,v))}
+function ask(){if(!q)q=requestAnimationFrame(draw)}
+load();addEventListener('scroll',ask,{passive:true});addEventListener('resize',function(){shown='';ask()});ask()
+})();
+</script>
+</body>
+</html>
